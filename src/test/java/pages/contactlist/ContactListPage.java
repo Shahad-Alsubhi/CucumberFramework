@@ -11,6 +11,7 @@ import java.util.List;
 public class ContactListPage {
 
     public ContactListPage() {
+
         PageFactory.initElements(Driver.getDriver(), this);
     }
 
